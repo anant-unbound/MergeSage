@@ -32,7 +32,7 @@ You will need:
 Open PowerShell and move into the project folder:
 
 ```powershell
-cd C:\Users\kaura\Downloads\MergeSage
+cd path\to\MergeSage
 npm install
 ```
 
@@ -46,8 +46,8 @@ Copy-Item .\client\.env.example .\client\.env
 Those files live here:
 
 ```text
-C:\Users\kaura\Downloads\MergeSage\server\.env
-C:\Users\kaura\Downloads\MergeSage\client\.env
+.\server\.env
+.\client\.env
 ```
 
 They contain private credentials. Keep them off GitHub and never paste their contents into chats or screenshots.
@@ -79,7 +79,7 @@ docker ps
 Open the server environment file:
 
 ```powershell
-notepad C:\Users\kaura\Downloads\MergeSage\server\.env
+notepad .\server\.env
 ```
 
 Leave these local settings as they are:
@@ -161,7 +161,7 @@ winget install ngrok.ngrok
 Create a free ngrok account, find its authtoken, then open ngrok's configuration file:
 
 ```powershell
-notepad C:\Users\kaura\AppData\Local\ngrok\ngrok.yml
+notepad "$env:LOCALAPPDATA\ngrok\ngrok.yml"
 ```
 
 Replace the file contents with this, inserting your own token after `authtoken:`:
@@ -183,7 +183,7 @@ ngrok config check
 Open four separate PowerShell windows. In each one, first run:
 
 ```powershell
-cd C:\Users\kaura\Downloads\MergeSage
+cd path\to\MergeSage
 ```
 
 Then leave one of these commands running in each window:
