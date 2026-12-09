@@ -29,10 +29,11 @@ You will need:
 
 ## Install the project
 
-Open PowerShell and move into the project folder:
+Clone the repository and install dependencies:
 
 ```powershell
-cd path\to\MergeSage
+git clone https://github.com/anant-unbound/MergeSage.git
+cd MergeSage
 npm install
 ```
 
@@ -43,14 +44,7 @@ Copy-Item .\server\.env.example .\server\.env
 Copy-Item .\client\.env.example .\client\.env
 ```
 
-Those files live here:
-
-```text
-.\server\.env
-.\client\.env
-```
-
-They contain private credentials. Keep them off GitHub and never paste their contents into chats or screenshots.
+Those files live at `server\.env` and `client\.env`. They contain private credentials—keep them off GitHub and never paste their contents into chats or screenshots.
 
 ## Start MongoDB and Redis
 
@@ -76,7 +70,7 @@ docker ps
 
 ## Configure the server
 
-Open the server environment file:
+Open `server\.env` in your editor:
 
 ```powershell
 notepad .\server\.env
@@ -180,13 +174,7 @@ ngrok config check
 
 ## Run MergeSage
 
-Open four separate PowerShell windows. In each one, first run:
-
-```powershell
-cd path\to\MergeSage
-```
-
-Then leave one of these commands running in each window:
+Open four separate PowerShell windows inside the `MergeSage` repository folder, and leave one of these commands running in each window:
 
 | What it runs | Command |
 | --- | --- |
